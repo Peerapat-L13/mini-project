@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt&display=swap');
+
+*{
+    font-family: "Prompt", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    box-sizing: border-box;
+    line-height: 1.5;
+}

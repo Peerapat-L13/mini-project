@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugar Bakery</title>
+    <link rel="icon" type="image/png" href="Picture/logo-title.png">
+    <link rel="stylesheet" href="index.css"> 
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <header>
+        <!-- แถบบนสุด -->
+        <div class="bg-[#947455] h-[66px]">
+        </div>
+
+        <div class="flex items-center justify-center">
+            <nav id="default-navbar" class="bg-[#ffffff] h-[130px] flex justify-between items-center w-[1150px]">
+                <a href="index.html"><img src="Picture/logo.png" class="h-[130px]" alt="Sugar Cloud Logo"></a>
+                <div class="flex flex-row gap-[30px] text-[18px] text-[#947455] sticky top-0 z-50">
+                    <div class="relative group">
+                        <a href="#" class="hover:text-[#f17e4c] transition duration-200"><div class="font-bold">Products</div></a>
+                        <!-- drop down -->
+                        <div class="absolute hidden group-hover:block top-full -left-2 w-40 bg-white shadow-lg rounded-md z-50 border border-gray-100">
+                            <a href="product.html" class="block px-4 py-2 text-sm text-[#947455] hover:bg-[#f3f3f3] hover:text-[#f17e4c] transition duration-200">Bread</a>
+                            <a href="cake.html" class="block px-4 py-2 text-sm text-[#947455] hover:bg-[#f3f3f3] hover:text-[#f17e4c] transition duration-200">Cake</a>
+                            <a href="cookie.html" class="block px-4 py-2 text-sm text-[#947455] hover:bg-[#f3f3f3] hover:text-[#f17e4c] transition duration-200">Cookie</a>
+                            <a href="donut.html" class="block px-4 py-2 text-sm text-[#947455] hover:bg-[#f3f3f3] hover:text-[#f17e4c] transition duration-200">Donut</a>
+                        </div>
+                    </div>
+                    
+                    
+                    <a href="" class="hover:text-[#f17e4c] transition duration-200"><div class="font-bold">Drinks</div></a>
+
+                    <div class="relative group">
+                        <a href="#" class="hover:text-[#f17e4c] transition duration-200"><div class="font-bold">Promotion</div></a>
+                        
+                        <div class="absolute hidden group-hover:block top-full -left-2 w-40 bg-white shadow-lg rounded-md z-50 border border-gray-100">
+                            <a href="product.html" class="block px-4 py-2 text-sm text-[#947455] hover:bg-[#f3f3f3] hover:text-[#f17e4c] transition duration-200">โปรโมชั่น 1 แถม 1</a>
+                            <a href="cake.html" class="block px-4 py-2 text-sm text-[#947455] hover:bg-[#f3f3f3] hover:text-[#f17e4c] transition duration-200">โปรโมชั่น ลด 20%</a>
+                        </div>
+                    </div>
+                    
+                    <a href=""><svg class="h-[27px] w-[30px] fill-[#975f44] hover:fill-[#f17e4c] transition duration-200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M240 192C240 147.8 275.8 112 320 112C364.2 112 400 147.8 400 192C400 236.2 364.2 272 320 272C275.8 272 240 236.2 240 192zM448 192C448 121.3 390.7 64 320 64C249.3 64 192 121.3 192 192C192 262.7 249.3 320 320 320C390.7 320 448 262.7 448 192zM144 544C144 473.3 201.3 416 272 416L368 416C438.7 416 496 473.3 496 544L496 552C496 565.3 506.7 576 520 576C533.3 576 544 565.3 544 552L544 544C544 446.8 465.2 368 368 368L272 368C174.8 368 96 446.8 96 544L96 552C96 565.3 106.7 576 120 576C133.3 576 144 565.3 144 552L144 544z"/></svg></a>
+                    
+                    <a href="basket.html"><svg class="h-[27px] w-[30px] fill-[#975f44] hover:fill-[#f17e4c] transition duration-200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M24 48C10.7 48 0 58.7 0 72C0 85.3 10.7 96 24 96L69.3 96C73.2 96 76.5 98.8 77.2 102.6L129.3 388.9C135.5 423.1 165.3 448 200.1 448L456 448C469.3 448 480 437.3 480 424C480 410.7 469.3 400 456 400L200.1 400C188.5 400 178.6 391.7 176.5 380.3L171.4 352L475 352C505.8 352 532.2 330.1 537.9 299.8L568.9 133.9C572.6 114.2 557.5 96 537.4 96L124.7 96L124.3 94C119.5 67.4 96.3 48 69.2 48L24 48zM208 576C234.5 576 256 554.5 256 528C256 501.5 234.5 480 208 480C181.5 480 160 501.5 160 528C160 554.5 181.5 576 208 576zM432 576C458.5 576 480 554.5 480 528C480 501.5 458.5 480 432 480C405.5 480 384 501.5 384 528C384 554.5 405.5 576 432 576z"/></svg></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <nav id="fixed-navbar" class=" hidden fixed top-0 w-full z-50 bg-[#ffffff] shadow-md py-4 ">
+        <div class="flex gap-[50px] text-lg text-[#947455] justify-center">
+            <div class="flex gap-5">
+                <a href="#" class="font-bold hover:text-[#f17e4c] transition duration-200">Product</a>
+                <a href="#" class="font-bold hover:text-[#f17e4c] transition duration-200">Bread</a>
+                <a href="#" class="font-bold hover:text-[#f17e4c] transition duration-200">Cake</a>
+                <a href="#" class="font-bold hover:text-[#f17e4c] transition duration-200">Cookie</a>
+                <a href="#" class="font-bold hover:text-[#f17e4c] transition duration-200">Donut</a>
+                <a href="#" class="font-bold hover:text-[#f17e4c] transition duration-200">Drinks</a>
+                <a href=""><svg class="h-[27px] w-[30px] fill-[#975f44] hover:fill-[#f17e4c] transition duration-200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M24 48C10.7 48 0 58.7 0 72C0 85.3 10.7 96 24 96L69.3 96C73.2 96 76.5 98.8 77.2 102.6L129.3 388.9C135.5 423.1 165.3 448 200.1 448L456 448C469.3 448 480 437.3 480 424C480 410.7 469.3 400 456 400L200.1 400C188.5 400 178.6 391.7 176.5 380.3L171.4 352L475 352C505.8 352 532.2 330.1 537.9 299.8L568.9 133.9C572.6 114.2 557.5 96 537.4 96L124.7 96L124.3 94C119.5 67.4 96.3 48 69.2 48L24 48zM208 576C234.5 576 256 554.5 256 528C256 501.5 234.5 480 208 480C181.5 480 160 501.5 160 528C160 554.5 181.5 576 208 576zM432 576C458.5 576 480 554.5 480 528C480 501.5 458.5 480 432 480C405.5 480 384 501.5 384 528C384 554.5 405.5 576 432 576z"/></svg></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- สินค้าทั้งของหมวดหมู่ -->
+    <section class="h-full bg-[#fdf8e8] flex justify-center">
+        <div class="w-[1170px] flex flex-col mt-[20px]">
+            <nav aria-label="breadcrumb" class="ml-[30px]">
+                <ol class="breadcrumb">
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="product.html">สินค้าทั้งหมด</a></li>
+                    <li><a href="category.html">ขนมปัง</a></li>
+                    <li><a href="product_detail.html">ขนมปังซาวโดว์</a></li>
+                </ol>
+            </nav>
+            <div class="pt-[20px] pb-[60px] flex flex-col items-start  ml-[30px]">
+                <div class="flex flex-row">
+                    <img src="Picture/ขนมปังซาวโดว์.png" class="h-[400px] w-[400px] border-[1px] border-[#D9D9D9] border-solid" alt="">
+                    <div class="ml-[30px]">   
+                        <h1 class="text-[40px] text-[#85482a] mb-[30px]">
+                            มาม่อนกาแฟ ซาวโดว์
+                        </h1>
+                        <p class="text-[#a06b2e] text-[18px] mb-[30px]">
+                            เค้ก วานิลลา สูตรต้นตำรับ มาม่อนเค้กเนื้อเนียน นุ่ม เบา หวานพอดี เพื่อสุขภาพโรยหน้าด้วยเชดด้าชีสนำเข้าจากประเทศนิวซีแลนด์
+                        </p>
+                        <div class="w-full h-[2px] bg-[#d1d1d1] mb-[30px]">
+                        </div>
+                        <span class="text-[22px] text-[#f17e4c] mb-[10px]">฿500</span> 
+                        <div class="flex flex-row items-center mb-[30px]">
+                            <span class="text-[18px] font-bold text-[#947455] mr-[50px]">จำนวน</span>
+                            <div class="flex border border-gray-300 rounded-md overflow-hidden shadow-sm">
+                                <button 
+                                    id="decrement-btn" 
+                                    class="w-10 h-10 flex items-center justify-center text-xl font-semibold text-gray-600 bg-gray-50 hover:bg-gray-100 transition duration-150 border-r"
+                                    aria-label="ลดจำนวน">
+                                    &minus;
+                                </button>
+                                <input 
+                                    type="text" 
+                                    id="quantity-display" 
+                                    value="1" 
+                                    readonly 
+                                    class="w-12 h-10 text-center text-lg font-semibold text-[#947455] focus:outline-none bg-white" 
+                                    min="1" 
+                                    max="100" /> 
+                                    
+                                <button 
+                                    id="increment-btn" 
+                                    class="w-10 h-10 flex items-center justify-center text-xl font-semibold text-gray-600 bg-gray-50 hover:bg-gray-100 transition duration-150 border-l"
+                                    aria-label="เพิ่มจำนวน">
+                                    &plus;
+                                </button>
+                            </div>
+                        </div>
+                        <button class="bg-[#fff] text-[14px] w-[302px] h-[44px] border-[1px] border-[#de5323] rounded-[45px] text-[#de5323] flex flex-row items-center justify-center group hover:bg-[#de5323] mb-[20px]">
+                                <svg class="h-[20px] w-[23px] fill-[#de5323] group-hover:fill-[#fff] transition-colors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M24 48C10.7 48 0 58.7 0 72C0 85.3 10.7 96 24 96L69.3 96C73.2 96 76.5 98.8 77.2 102.6L129.3 388.9C135.5 423.1 165.3 448 200.1 448L456 448C469.3 448 480 437.3 480 424C480 410.7 469.3 400 456 400L200.1 400C188.5 400 178.6 391.7 176.5 380.3L171.4 352L475 352C505.8 352 532.2 330.1 537.9 299.8L568.9 133.9C572.6 114.2 557.5 96 537.4 96L124.7 96L124.3 94C119.5 67.4 96.3 48 69.2 48L24 48zM208 576C234.5 576 256 554.5 256 528C256 501.5 234.5 480 208 480C181.5 480 160 501.5 160 528C160 554.5 181.5 576 208 576zM432 576C458.5 576 480 554.5 480 528C480 501.5 458.5 480 432 480C405.5 480 384 501.5 384 528C384 554.5 405.5 576 432 576z"/></svg>
+                                <div class="group-hover:text-white">สั่งซื้อสินค้า</div>
+                        </button>
+                        <div>
+                            หมวดหมู่ : Bread, Best Seller ****
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- เส้นตัด -->
+            <div class="w-full bg-[#d1d1d1] h-[2px] ml-[30px]">
+            </div>
+        <div class="ml-[30px] my-[30px] text-[22px] text-[#85482a]">
+                สินค้าที่เกี่ยวข้อง
+            
+            <div class="grid grid-cols-4 gap-x-[30px] gap-y-[20px] mt-[20px] mb-[60px]">
+                <div class="flex flex-col items-center border-[1px] border-solid border-[#D9D9D9]">
+                    <img src="Picture/คุกกี้ช็อกโกแลตชิพ.jpg" alt="ไฟล์เสีย" class="w-full h-[253px] rounded-t-[5px] transition-transform duration-500 ease-in-out  hover:scale-105">
+                    <div class="w-full bg-white flex flex-col items-center  rounded-b-[5px] pb-[15px]">
+                        <a href="" class="text-[22px] text-[#A13500] mt-[20px]">คุกกี้ช็อกโกแลตชิพ</a>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center border-[1px] border-solid border-[#D9D9D9]">
+                    <img src="Picture/โดนัทเคลือบน้ำตาล.png" alt="ไฟล์เสีย" class="w-full h-[253px] rounded-t-[5px] transition-transform duration-500 ease-in-out  hover:scale-105">
+                    <div class="w-full bg-white flex flex-col items-center  rounded-b-[5px] pb-[15px]">
+                        <a href="" class="text-[22px] text-[#A13500] mt-[20px]">โดนัทเคลือบน้ำตาล</a>
+                    </div>
+                </div>
+                <div class="flex flex-col items-centerborder-solid border-[#D9D9D9]">
+                    <img src="Picture/ชาเขียวนมสด.png" alt="ไฟล์เสีย" class="w-full h-[253px] rounded-t-[5px] transition-transform duration-500 ease-in-out  hover:scale-105">
+                    <div class="w-full bg-white flex flex-col items-center  rounded-b-[5px] pb-[15px]">
+                        <a href="" class="text-[22px] text-[#A13500] mt-[20px] w">ชาเขียวนมสด</a>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center border-[1px] border-solid border-[#D9D9D9]">
+                    <img src="Picture/คุกกี้โอริโอ้.png" alt="ไฟล์เสีย" class="w-full h-[253px] rounded-t-[5px] transition-transform duration-500 ease-in-out  hover:scale-105">
+                    <div class="w-full bg-white flex flex-col items-center  rounded-b-[5px] pb-[15px]">
+                        <a href="" class="text-[22px] text-[#A13500] mt-[20px]">คุกกี้โอริโอ้</a>
+                    </div>
+                </div>
+            </div>        
+        </div>
+    </section>
+    
+
+    <!-- footer -->
+    <section id="footer" class="h-[508px] bg-[#947455]">
+        <div class="flex flex-row justify-between px-[50px] pt-[50px] items-start ">
+            <div class="flex flex-row gap-10">
+                <div class="w-[449px] h-[346px] bg-[#FFF3DA] rounded-[30px] p-[35px]">
+                    <div class="text-[16px]">
+                        Sugar Cloud (ชูการ์ คลาวด์) แบรนด์เบเกอรี่โฮมเมดขนมเจ้คิวเค้กสูตรต้นตำรับ SINCE 2005 <br><br>
+                        1381 ถ. ประชาราษฎร์สาย1 แขวงวงศ์สว่าง บางซื่อ กรุงเทพมหานคร 10800 <br><br>
+                        สั่งซื้อเบเกอรี่ เครื่องดื่ม <br>
+                        Tel : 08x-xxx-xxxx <br><br>
+                        เวลาทำการ เปิดทุกวัน: 09:00 - 18:00 น.
+                    </div>
+                    <div>
+
+                    </div>
+                </div>
+                <div class="w-[449px] h-[346px] bg-[#FFF3DA] rounded-[30px] p-[35px]">
+                    <h2 class="text-[20px]">Product & Service</h2>
+                    <p class="text-[14px]">Cake <br>
+                    Cookie <br>    
+                    Bread <br>
+                    Drink <br><br>
+                    </p>
+
+                    <h2 class="text-[20px]">Company</h2>
+                    <p class="text-[14px]">About Us <br>
+                    Contract Us <br>    
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-row justify-center">
+                <img src="Picture/logo.png" alt="ไฟล์เสีย" class="h-[350px]">
+            </div>
+        </div>
+    </section>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt&display=swap');
+
+*{
+    font-family: "Prompt", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* category */
+.breadcrumb {
+  list-style: none;
+  display: flex;
+  gap: 5px;
+}
+.breadcrumb li::after {
+  content: "/";
+  margin: 0 5px;
+}
+.breadcrumb li:last-child::after {
+  content: "";
+}
+.breadcrumb a {
+  text-decoration: none;
+  color: #975f44;
+}
+.breadcrumb a:hover{
+    text-decoration: underline; 
+    color: #a3a3a3;
+}
+.breadcrumb li.active {
+  font-weight: bold;
+  color: #333;
+}
+
+/* dropdown */
+.navbar-list {
+    list-style: none; /* ลบจุดนำหน้าเมนู */
+    display: flex;    /* จัดเรียงเมนูในแนวนอน */
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-list li {
+    padding: 0 15px; /* เว้นระยะห่างระหว่างเมนู */
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #4b2c12; /* ใช้สีน้ำตาลตามโลโก้ของคุณ */
+    font-weight: bold;
+}
+
+/* --- สไตล์สำหรับ Dropdown Menu โดยเฉพาะ --- */
+
+.dropdown-menu {
+    position: relative; /* สำคัญมาก: กำหนดให้เมนูย่อยวางตัวตามเมนูหลัก */
+    display: inline-block;
+}
+
+.dropdown-content {
+    /* ซ่อนเมนูย่อยเริ่มต้น */
+    display: none; 
+    
+    position: absolute;
+    background-color: #f7f3e8; /* สีพื้นหลังของเมนูย่อย (สีอ่อนตามธีมเว็บคุณ) */
+    min-width: 120px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; /* ทำให้เมนูย่อยซ้อนทับเนื้อหาอื่น */
+    padding: 8px 0;
+    border-radius: 4px;
+}
+
+.dropdown-content li {
+    padding: 0;
+}
+
+.dropdown-content a {
+    color: #4b2c12;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block; /* ทำให้ลิงก์เต็มพื้นที่ */
+    font-weight: normal;
+}
+
+/* เมื่อเอาเมาส์ชี้ที่ลิงก์ย่อย ให้เปลี่ยนสีพื้นหลัง */
+.dropdown-content a:hover {
+    background-color: #e6e0d3; 
+}
+
+/* --- ส่วนสำคัญ: เมื่อชี้ที่เมนูหลัก Dropdown จะปรากฏ --- */
+.dropdown-menu:hover .dropdown-content {
+    display: block; /* สั่งให้เมนูย่อยแสดง */
+}
+
+/* ไม่เอาลูกศรเพิ่มลด */
+  /* สำหรับ Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+/* login-box */
+.login-box {
+            background-color: #ffffff; /* กล่องสีขาว */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* เงาอ่อนๆ */
+        }
+
+        
